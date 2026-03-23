@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tab Sense</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+
+    <header>
+      <div class="wordmark">
+        <span class="wordmark-tab">tab</span><span class="wordmark-sense">sense</span>
+      </div>
+      <nav>
+        <button id="btnSummaries" class="nav-btn active">Summaries</button>
+        <button id="btnGraph" class="nav-btn">Graph</button>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- Summary view -->
+      <section id="summariesView">
+        <div id="summaryList"></div>
+      </section>
+
+      <!-- Graph view -->
+      <section id="graphView" class="hidden">
+
+        <div id="graphCanvas"></div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <!-- Detail drawer -->
+  <div id="drawer" class="hidden">
+    <div id="drawerBackdrop"></div>
+    <div id="drawerPanel">
+      <div id="drawerHeader">
+        <h3 id="drawerTitle"></h3>
+        <button id="drawerClose">✕</button>
+      </div>
+      <p id="drawerSummary"></p>
+      <button id="drawerGoBtn">Go to tab →</button>
+    </div>
+  </div>
+
+  <script src="libs/d3.v7.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

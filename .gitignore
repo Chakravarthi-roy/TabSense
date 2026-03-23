@@ -1,0 +1,17 @@
+# Environment — never commit the API key
+Backend/.env
+
+# Graph output — runtime generated, not source code
+Backend/outputs/
+
+# venv
+Backend/env/
+
+# Python cache
+Backend/__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
